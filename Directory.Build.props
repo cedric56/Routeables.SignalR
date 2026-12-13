@@ -6,7 +6,7 @@
     <Version Condition="'$(VersionSuffix)' != ''">$(VersionPrefix)-$(VersionSuffix)</Version>
     <!-- The version of the Routeables package that Routeables.SignalR depends on, and that the samples are built against. -->
     <RouteablesPackageVersion Condition="'$(RouteablesPackageVersion)' == '' And '$(RouteablesVersion)' != ''">$(RouteablesVersion)</RouteablesPackageVersion>
-    <RouteablesPackageVersion Condition="'$(RouteablesPackageVersion)' == ''">2.1.0</RouteablesPackageVersion>
+    <RouteablesPackageVersion Condition="'$(RouteablesPackageVersion)' == ''">3.0.1</RouteablesPackageVersion>
     <!--
       Where the Routeables repository is checked out: next to this one by default. Only the samples use it, for the sources of the XAnimals view
       models (samples/XAnimals); its revision must match RouteablesPackageVersion.
